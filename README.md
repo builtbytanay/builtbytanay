@@ -44,6 +44,10 @@ I design and build intelligent products for web and mobile, pairing thoughtful i
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="44" height="44" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="44" height="44" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="44" height="44" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="44" height="44" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="44" height="44" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="44" height="44" />
 </p>
 
 | Area | Technologies |
@@ -53,6 +57,7 @@ I design and build intelligent products for web and mobile, pairing thoughtful i
 | **Backend & APIs** | Python · FastAPI · Node.js · REST APIs |
 | **AI & agent systems** | MCP · LangGraph · Retrieval-augmented generation (RAG) · Tool integration · Persistent memory |
 | **Data & prototyping** | SQLite · Streamlit |
+| **Cloud & infrastructure** | AWS · Google Cloud (GCP) · Docker · Kubernetes |
 | **Development workflow** | Git · GitHub |
 
 ### GitHub stats
