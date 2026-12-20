@@ -14,9 +14,11 @@ I design and build intelligent products for web and mobile, pairing thoughtful i
 
 ### What I build
 
-- **iOS experiences** with Swift and SwiftUI, with a focus on thoughtful interfaces and clear architecture.
-- **AI agents** that connect tools, retrieve knowledge, and support human decisions.
-- **Developer tools** for evaluating agents, reviewing code, and investigating incidents.
+- **Native & cross-platform mobile apps** with Swift, SwiftUI, and React Native — combining platform-specific polish with shared engineering across iOS and Android.
+- **Modern web applications** with React and Next.js — building responsive interfaces, reusable components, and cohesive user experiences.
+- **Backend systems & APIs** with FastAPI, Node.js, and Python — designing clear service boundaries, data flows, and integrations that support real product needs.
+- **AI-powered products & agents** with MCP and LangGraph — connecting models, tools, retrieval, and persistent memory to useful workflows with human oversight.
+- **Developer tools & automation** for agent evaluation, code review, and incident investigation — making complex workflows easier to inspect and maintain.
 
 ### Selected projects
 
