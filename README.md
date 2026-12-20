@@ -2,9 +2,9 @@
 
 # Hi, I'm Tanay 👋
 
-### Full Stack AI Engineer
+### Full Stack AI & Mobile Engineer
 
-I build full stack AI products — from React interfaces and Python workflows to tool-connected agents with MCP and LangGraph. I also create native iOS experiences with SwiftUI.
+I design and build intelligent products for web and mobile, pairing thoughtful interfaces with capable AI systems. My work spans React applications, Python services, native SwiftUI experiences, and agents powered by MCP and LangGraph — with a focus on clear architecture and purposeful design.
 
 [Explore my projects](https://github.com/builtbytanay?tab=repositories)
 
