@@ -23,15 +23,16 @@ I design and build intelligent products for web and mobile, pairing thoughtful i
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [TanayShieldKit](https://github.com/builtbytanay/TanayShieldKit) | Device intelligence, privacy analysis, and explainable risk scoring | Swift 6 |
-| [Agent Evaluation Lab](https://github.com/builtbytanay/agent-evaluation-lab) | Evaluates prompt variants, coverage, latency, usage, and regression baselines | React · MCP · LangGraph |
-| [Personal Knowledge Agent](https://github.com/builtbytanay/personal-knowledge-agent) | Knowledge workspace with local retrieval and persistent notebook memory | React · MCP · LangGraph |
-| [Workflow Builder Agent](https://github.com/builtbytanay/workflow-builder-agent) | Plans workflows with approved schedules, retries, and execution history | React · MCP · LangGraph · SQLite |
-| [PR Review Agent](https://github.com/builtbytanay/pr-review-agent) | Reviews unified diffs with heuristic findings and human approval | React · MCP · LangGraph |
-| [Research Weave](https://github.com/builtbytanay/research-weave) | Source-grounded research assistant | Python · MCP · LangGraph · Streamlit |
+| [Agent Evaluation Lab](https://github.com/builtbytanay/agent-evaluation-lab) | Evaluates prompt variants, coverage, latency, usage, and regression baselines | React · FastAPI · MCP · LangGraph |
+| [Personal Knowledge Agent](https://github.com/builtbytanay/personal-knowledge-agent) | Knowledge workspace with local retrieval and persistent notebook memory | React · FastAPI · MCP · LangGraph |
+| [Workflow Builder Agent](https://github.com/builtbytanay/workflow-builder-agent) | Plans workflows with approved schedules, retries, and execution history | React · FastAPI · MCP · LangGraph · SQLite |
+| [PR Review Agent](https://github.com/builtbytanay/pr-review-agent) | Reviews unified diffs with heuristic findings and human approval | React · FastAPI · MCP · LangGraph |
+| [Research Weave](https://github.com/builtbytanay/research-weave) | Source-grounded research assistant | Python · FastAPI · MCP · LangGraph · Streamlit |
 
 ### Tools & technologies
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="48" height="48" />
@@ -45,7 +46,7 @@ I design and build intelligent products for web and mobile, pairing thoughtful i
 
 **AI & agents:** Python · MCP · LangGraph · Retrieval-augmented generation
 
-**Web & data:** React · JavaScript · Streamlit · SQLite
+**Web & data:** React · JavaScript · FastAPI · Streamlit · SQLite
 
 ### GitHub stats
 
