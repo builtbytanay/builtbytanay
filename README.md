@@ -2,9 +2,9 @@
 
 # Hi, I'm Tanay 👋
 
-### iOS Engineer · AI & Agentic Systems Builder
+### Full Stack AI Engineer
 
-I turn ideas into clean, scalable products — from SwiftUI apps to AI agents built with MCP and LangGraph.
+I build full stack AI products — from React interfaces and Python workflows to tool-connected agents with MCP and LangGraph. I also create native iOS experiences with SwiftUI.
 
 [Explore my projects](https://github.com/builtbytanay?tab=repositories)
 
@@ -31,11 +31,40 @@ I turn ideas into clean, scalable products — from SwiftUI apps to AI agents bu
 
 ### Tools & technologies
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" title="Swift" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="48" height="48" />
+</p>
+
 **Mobile:** Swift · SwiftUI · iOS · watchOS
 
 **AI & agents:** Python · MCP · LangGraph · Retrieval-augmented generation
 
 **Web & data:** React · JavaScript · Streamlit · SQLite
+
+### GitHub stats
+
+<div align="center">
+
+<a href="https://github.com/builtbytanay?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api?username=builtbytanay&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="Tanay's GitHub stats: stars, commits, pull requests, issues, and contributions" height="195" />
+</a>
+<a href="https://github.com/builtbytanay?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=builtbytanay&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages across Tanay's public repositories" height="195" />
+</a>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=builtbytanay&amp;theme=tokyonight" alt="Tanay's GitHub contribution activity" width="700" />
+
+[Stats card API](https://github-readme-stats.vercel.app/api?username=builtbytanay&show_icons=true&include_all_commits=true) · [GitHub profile API (JSON)](https://api.github.com/users/builtbytanay)
+
+</div>
+
+Stats reflect publicly available GitHub activity. Commit totals and language breakdowns depend on the provider's coverage; private activity is not included.
 
 ### My approach
 
